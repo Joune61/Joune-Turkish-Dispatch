@@ -1,0 +1,8 @@
+# Derlenen uygulama ve sürüm paketleri depoya değil, Releases bölümüne konur
+*.exe
+*.zip
+*.log
+*.yedek*
+Thumbs.db
+desktop.ini
+__pycache__/

@@ -1,0 +1,1375 @@
+Çağrı adları: Adam 12 (Berke), Lincoln 7 (Emirhan), Air 1 (Hasim), Mary 4, Queen 1. Adam, doğru okunsun diye seslendirmede "Edım" yazıldı.
+
+===== MERKEZ (Gamze ve Güzin) =====
+
+[agir]
+  01  Şüphelide ağır silah var, bölgeyi boşaltın.
+  02  Patlayıcı kullanıyor, araçlardan uzaklaşın.
+  03  Ağır silah doğrulandı, zırhlı araç çıkarıyorum.
+  04  Patlama bildirildi, sağlık ekipleri hazır olsun.
+  05  Yan yana durmayın, patlayıcı var.
+  06  Bu silahla araç imha edebilir, dağılın.
+
+[araba]
+  01  Şüpheli araçla kaçıyor, ekipler takibe başlasın.
+  02  Kaçan araç durmuyor, öndeki ekipler yolu kapatsın.
+  03  Takip sürüyor, aracı gözden kaçırmayın.
+  04  Dur ihtarına uymayan bir araç var, takip edin.
+  05  Araçlı kovalamaca sürüyor, telsizi meşgul etmeyin.
+  06  Kaçan aracın önüne geçmeye çalışın.
+  07  Ekipler, aracı iki yandan sıkıştırın.
+  08  Sürücü tehlikeli sürüyor, mesafenizi koruyun.
+  09  Kavşaklarda trafiği durdurun, araç geçiyor.
+  10  Merkez, takipteki ekiplerden konum bekliyor.
+  11  Kaçan araç ana yola çıkabilir, girişleri tutun.
+  12  Aracın plakası sorgulanıyor, takibe devam.
+  13  Araç muhtemelen çalıntı, dikkatli olun.
+  14  Lastik patlatıcı şerit için uygun bir yer bulun.
+  15  Takip eden ekip, sirenleri kapatmayın.
+  16  Bu araç bu bölgeden çıkmayacak.
+  17  Direksiyon başındaki şahıs aranıyor, durdurun.
+  18  Ekipler, birbirinizin yolunu kesmeyin, sırayla takip.
+  19  Kovalamacaya yeni bir ekip katılıyor.
+  20  Araçla temas kurmadan önce sivilleri uzaklaştırın.
+  21  Şüpheli araç hâlâ hareket halinde.
+  22  Takipteki ekipler, aracın yakıtı bitene kadar bırakmayın.
+  23  Merkez kameralardan aracı izliyor.
+  24  Trafik kameraları aracı yakaladı, konum güncelleniyor.
+  25  Yayalar kaldırıma, araç bölgeden geçiyor.
+  26  Aracın yolunu tahmin edip önünü kesin.
+  27  Ekipler, araçtakilerin sayısını bildirin.
+  28  Sürücü bölgeyi iyi biliyor, tuzağa düşmeyin.
+  29  Bütün ışıkları kırmızıya aldık, yolu kapatın.
+  30  Kovalamaca uzarsa ekip değiştireceğiz, hazır olun.
+  31  Şüpheli araç hâlâ kaçıyor, baskıyı azaltmayın.
+  32  Araçlı takip sürüyor, konum bilgisini kesmeyin.
+  33  Öndeki ekip, hızını ona göre ayarla.
+  34  İkinci ekip arkadan destek versin.
+  35  Sürücü durmuyor, çivili şerit hazırlayın.
+  36  Takip eden ekip, güvenli mesafede kal.
+  37  Kaçan aracı gören ekip hattı açık tutsun.
+  38  Bir ekip önden, bir ekip arkadan gitsin.
+  39  Araç hareket halinde, kavşaklara dikkat.
+  40  Sürücüye megafonla durmasını söyleyin.
+  41  Gereksiz risk almayın, aracı zaten görüyoruz.
+  42  Takipteki ekip, yakıtın yetiyor mu?
+  43  Aracı sıkıştıracak bir yer arıyoruz.
+  44  Şüpheli aracı sürmeye devam ediyor, takipte kalın.
+
+[aracabindi]
+  01  Şüpheli bir araca bindi, takibe hazırlanın.
+  02  Şahıs direksiyona geçti, yolu kapatın.
+  03  Yaya şüpheli artık araçlı, ekipler araçlarına dönsün.
+  04  Şüpheli araç buldu, kovalamaca yeniden başlıyor.
+  05  Dikkat, şahıs araçla hareket ediyor.
+  06  Şüpheli araca bindi, tekrar ediyorum, araca bindi.
+  07  Yine araçlı, takip ekipleri hazırlansın.
+  08  Direksiyonda, önünü kapatın.
+  09  Araca bindi ama daha uzaklaşmadı, çabuk olun.
+  10  Yaya ekipler araçlarına dönsün, şüpheli sürüyor.
+
+[aracdegisti]
+  01  Şüpheli araç değiştirdi, eski tarifi unutun.
+  02  Yeni bir araca geçti, bilgileri güncelliyoruz.
+  03  Kaçtığı araç artık farklı, dikkatli olun.
+  04  Şahıs ikinci bir araç kullanıyor.
+  05  Araç değişikliği var, ekipler yeni aracı bildirsin.
+  06  Önceki araç terk edildi, yenisiyle kaçıyor.
+  07  Bizi şaşırtmaya çalışıyor, araç değiştirdi.
+  08  Bir araç daha çalındı, aynı şahıs.
+
+[aracdurdu]
+  01  Şüpheli araç durdu, dikkatli yaklaşın.
+  02  Araç hareketsiz, sürücü hâlâ içinde.
+  03  Durdu, ama inmiyor. Çevresini sarın.
+  04  Araç durdu, ellerini görmeden yaklaşmayın.
+  05  Ekipler, aracın önünü ve arkasını kapatın.
+  06  Şüpheli araçta bekliyor, tuzak olabilir.
+
+[aractanindi]
+  01  Şüpheli araçtan indi, artık yaya.
+  02  Araç terk edildi, sürücü yakında olmalı.
+  03  Dikkat, şahıs araçtan ayrıldı.
+  04  Araçtan indi, silahlı olabilir, temkinli yaklaşın.
+  05  Şahıs artık araçta değil, yaya ekipler hazırlansın.
+  06  Araçtan çıktı, ellerini görün.
+  07  Şüpheli aracın dışında, dikkatli yaklaşın.
+  08  Araç boş, şahıs yakınında.
+  09  İndi, şu an yaya. Çevresini kapatın.
+  10  Araçtan ayrıldı, geri binmesine izin vermeyin.
+  11  Dikkat, şüpheli araçtan çıktı.
+  12  Yaya devam ediyor, araçları çevreye yerleştirin.
+
+[arama]
+  01  Arama sürüyor, gören ekip hemen bildirsin.
+  02  Bölge arama devam ediyor, sokak sokak bakın.
+  03  Otoparkları ve ara sokakları kontrol edin.
+  04  Eşkâle uyan herkesi durdurun.
+  05  Şüpheli hâlâ bu bölgede olmalı.
+  06  Çevredeki güvenlik kameralarını inceliyoruz.
+  07  Vatandaştan bilgi gelirse aktaracağız.
+  08  Arama alanını genişletiyoruz.
+  09  Terk edilmiş binalara bakın.
+  10  Ekipler ikişerli gruplar halinde arasın.
+  11  Henüz bir iz yok, aramayı bırakmayın.
+  12  Benzin istasyonlarını ve marketleri kontrol edin.
+  13  Şahıs kıyafet değiştirmiş olabilir.
+  14  Araç değiştirmiş olabilir, dikkatli bakın.
+  15  Çöp konteynerlerinin arkasına kadar bakın.
+  16  Kontrol noktalarından geçen olmadı, içeride.
+  17  Her ekip kendi bölgesinden sorumlu.
+  18  Sessiz ilerleyin, yerinizi belli etmeyin.
+  19  Bir ihbar asılsız çıktı, aramaya devam.
+  20  Köprü altlarını ve sahili de kontrol edin.
+  21  Merkez hâlâ olumlu haber bekliyor.
+  22  Zaman geçiyor, izi soğutmayın.
+  23  Taksileri ve toplu taşımayı kontrol edin.
+  24  Bulan ekip tek başına müdahale etmesin.
+
+[arazi]
+  01  Araç yoldan çıktı, araziye girdi.
+  02  Şüpheli toprak yola saptı, arazi araçları lazım.
+  03  Asfalt dışında ilerliyor, dikkatli takip edin.
+  04  Araziden kaçıyor, karşı yolu tutun.
+  05  Ekipler, araziye uygun olmayan araçla girmeyin.
+  06  Şüpheli yolu terk etti, havadan destek iyi olur.
+  07  Arazide izini kaybetmeyin, yollara geri dönecektir.
+
+[bati]
+  01  Şüpheli batıya ilerliyor.
+  02  Batı yönünde kaçış var, önünü kesin.
+  03  Ekipler batıya yönelsin.
+  04  Son bilgi, şahıs batıya gidiyor.
+  05  Batıdaki ekipler hazır olsun, size geliyor.
+  06  Yön batı, tekrar ediyorum, yön batı.
+
+[bekle]
+  01  Olay yerine en yakın ekip kim, cevap versin.
+  02  Ekipler yolda, varınca durumu bildirin.
+  03  İhbarı yapan vatandaş hâlâ hatta, bilgi alıyorum.
+  04  Varış sürenizi bildirin.
+  05  Olay yeri henüz kontrol edilmedi, ekip bekleniyor.
+  06  Yaklaşan ekipler, çevreye dikkat edin.
+  07  Konumu ekranınıza gönderdim, oraya yönelin.
+  08  Olay yerine yaklaşırken yavaşlayın, sivil var.
+  09  Şahsın eşkâli birazdan gelecek, yola devam edin.
+  10  Daha kimse varmadı mı? Zaman geçiyor.
+
+[bitti]
+  01  Şüpheli bulunamadı, ekipler normal devriyeye dönsün.
+  02  Arama sonlandırıldı, bütün birimlere teşekkürler.
+  03  Olay kapandı, bölge normale döndü.
+  04  Şahıs bölgeden ayrılmış, aramayı bitiriyoruz.
+  05  Barikatlar kaldırılsın, trafik açılsın.
+  06  Elimizde yeni bilgi yok, dosya açık kalacak.
+  07  Bütün ekipler, raporlarınızı teslim edin.
+  08  Takip sona erdi, eşkâl bilgisi dağıtılacak.
+  09  Merkezden ekiplere, görev tamam, dikkatli dönün.
+  10  Şüpheli bu sefer kurtuldu, bir dahaki sefere.
+  11  Alarm seviyesi düşürüldü, normal düzene geçin.
+  12  Aramayı dedektiflere devrediyoruz.
+  13  İz kalmadı, ekipler yerine dönsün.
+
+[bittitemassiz]
+  01  Olay yerinde kimse bulunamadı, ekipler dönsün.
+  02  İhbar sonuçsuz kaldı, devriyeye devam.
+  03  Şahıs ekipler varmadan ayrılmış.
+  04  Olay yeri sakin, ihbarı kapatıyorum.
+  05  Müdahaleye gerek kalmadı, ekipler geri dönsün.
+  06  İhbar kapandı, teşekkürler.
+  07  Şüpheliye rastlanmadı, tutanak tutup dönün.
+  08  Yoldaki ekipler, ihbar iptal.
+
+[bulundu]
+  01  Şüpheli yeniden görüldü, ekipler yönelsin.
+  02  Göz teması sağlandı, takip devam ediyor.
+  03  Şahsın yeri belli oldu, çemberi daraltın.
+  04  Bulduk, bütün ekipler konuma!
+  05  Kameralar şahsı yakaladı, konum geçiliyor.
+  06  İhbar doğru çıktı, aradığımız kişi orada.
+  07  Temas yeniden kuruldu, takibe devam.
+  08  Merkezden herkese, şüpheli bulundu.
+  09  Şahıs hareket etti ve görüldü, yaklaşın.
+  10  Görüntü geldi, bu kesinlikle o.
+  11  Yakındaki ekipler, şüpheli çok yakınınızda.
+  12  Aramayı bırakın, takibe geçin.
+
+[bulundusaklan]
+  01  Şüpheli ortaya çıktı, bu sefer kaçırmayın.
+  02  Saklandığı yerden çıktı, önünü kesin.
+  03  Şüpheli saklandığı yerde bulundu.
+  04  Gizlendiği yer ortaya çıktı, çevresini sarın.
+  05  Şahıs saklanıyormuş, ekip onu gördü.
+  06  Saklanması işe yaramadı, konumu belli.
+  07  Gizlendiği yerden çıktı, yaklaşın.
+  08  Saklandığı yeri bulduk, çıkışları kapatın.
+  09  Demek oradaymış, ekipler yönelsin.
+  10  Saklanan şüpheli görüldü, dikkatli olun.
+
+[catisma]
+  01  Şüpheli silahlı ve tehlikeli, bütün ekipler dikkatli olsun.
+  02  Şüpheli ekiplere ateş açıyor, siper alın!
+  03  Silahlı çatışma var, bütün ekipler dikkat!
+  04  Ateş altındaki ekipler, durumunuzu bildirin.
+  05  Memurlarımıza ateş açıldı, takviye gönderiyoruz.
+  06  Çatışma sürüyor, sivilleri bölgeden çıkarın.
+  07  Ateş serbest, tekrar ediyorum, ateş serbest.
+  08  Şüpheli silahını bırakmıyor, karşılık verin.
+  09  Açıkta kalmayın, siperden ateş edin.
+  10  Ekipler, birbirinizin ateş hattına girmeyin.
+  11  Çatışma bölgesine sivil sokmayın.
+  12  Dayanın, destek iki dakika uzakta.
+  13  Ateş kesilene kadar yaklaşmayın.
+  14  Kurşun geçirmez kalkan yolda, bekleyin.
+  15  Kayıp vermek istemiyorum, siperde kalın.
+  16  Ateş gücümüzü artırıyoruz, özel ekip geliyor.
+
+[catismauzun]
+  01  Şüphelinin cephanesi çok, dikkatli olun.
+  02  Çatışmadaki ekipler, mühimmat durumunu bildirin.
+
+[cember]
+  01  Olay yeri kuşatıldı, emir bekleyin.
+  02  Kuşatma sürüyor, nöbeti bırakmayın.
+
+[cevapcatisma]
+  01  Anlaşıldı, destek geliyor.
+  02  Tamam, yakındaki ekipleri yönlendiriyorum.
+  03  Alındı, birbirinizi koruyun.
+  04  Anlaşıldı, takviye beş dakika uzakta.
+  05  Duyuyorum, en yakın ekip size dönüyor.
+  06  Anlaşıldı, siperde kalın, geliyorlar.
+  07  Tamam, özel ekibi çıkarıyorum.
+  08  Dayanın, üç ekip yolda.
+  09  Anlaşıldı, ambulansı hazırda tutuyorum.
+  10  Duydum, bölgeyi kapattırıyorum.
+
+[cevapekip]
+  01  Mesajınız alındı, dikkatli olun.
+  02  Anlaşıldı, telsizde kalın.
+  03  Alındı, bilgiyi diğer ekiplere geçiyorum.
+  04  Tamamdır, kayda geçti.
+  05  Duydum, dikkat edin.
+  06  Tamam, başka ekip de geliyor.
+  07  Anlaşıldı, gelişmeleri bekliyorum.
+  08  Teşekkürler, hat açık.
+  09  Tamam, yalnız hareket etmeyin.
+  10  Aldım, haritada işaretledim.
+
+[cevapheli]
+  01  Anlaşıldı hava birimi, yer ekiplerine aktarıyorum.
+  02  Tamam hava birimi, gözünüz üzerinde olsun.
+  03  Anlaşıldı, yer ekipleri sizi duyuyor.
+  04  Bilgi alındı, yolları kapatıyoruz.
+  05  Teşekkürler hava birimi, irtibatta kalın.
+  06  Tamam, ekipler o yöne kayıyor.
+  07  Air bir, anlaşıldı, takibe devam.
+  08  Teşekkürler Air bir, aktarıyorum.
+  09  Air bir, görüntüyü kaybetme.
+  10  Tamam Air bir, ekipler seni dinliyor.
+  11  Air bir, yakıtın bitmeden haber ver.
+
+[cevapheliates]
+  01  Alındı, güvenli mesafede kalın.
+  02  Air bir, hemen yüksel.
+  03  Air bir, hasar var mı?
+  04  Anlaşıldı Air bir, menzilden çık.
+  05  Air bir, gerekirse üsse dön.
+  06  Duydum Air bir, yerden karşılık veriyoruz.
+
+[cevaptakip]
+  01  Tamam, takip sizde.
+  02  Anlaşıldı, konumunuzu görüyorum.
+  03  Anlaşıldı, önünü kestiriyorum.
+  04  Tamam, arkandan destek geliyor.
+  05  Duydum, yolu kapattırıyorum.
+  06  Anlaşıldı, konumu herkese geçtim.
+  07  Güzel, bırakma.
+  08  Tamam, ikinci ekip sana katılıyor.
+  09  Anlaşıldı, hattı sana bırakıyorum.
+  10  Aldım, önündeki ekibi uyardım.
+
+[cevapyolda]
+  01  Tamam, varınca haber verin.
+  02  Anlaşıldı, sizi olay yerine yazdım.
+
+[dalis]
+  01  Dalgıç ekibine haber verildi.
+  02  Şüpheli daldı, gözden kaybetmeyin.
+  03  Suyun altında, nefes almak için çıkacak.
+  04  Daldı, çıkacağı yeri izleyin.
+
+[dogu]
+  01  Şüpheli doğuya ilerliyor.
+  02  Doğu yönünde kaçış var, önünü kesin.
+  03  Ekipler doğuya yönelsin.
+  04  Son bilgi, şahıs doğuya gidiyor.
+  05  Doğudaki ekipler hazır olsun, size geliyor.
+  06  Yön doğu, tekrar ediyorum, yön doğu.
+
+[emiraramaA]
+  01  Adam on iki, son görüldüğü yere bak.
+  02  Adam on iki, ara sokaklar sende.
+  03  Adam on iki, otoparkı kontrol et.
+  04  Adam on iki, çevredekilere sor, gören var mı?
+  05  Adam on iki, bir tur daha at.
+  06  Adam on iki, iz bulursan hemen haber ver.
+
+[emiraramaL]
+  01  Lincoln yedi, son görüldüğü yere bak.
+  02  Lincoln yedi, ara sokaklar sende.
+  03  Lincoln yedi, otoparkı kontrol et.
+  04  Lincoln yedi, çevredekilere sor, gören var mı?
+  05  Lincoln yedi, bir tur daha at.
+  06  Lincoln yedi, iz bulursan hemen haber ver.
+
+[emircatismaA]
+  01  Adam on iki, siperde kal.
+  02  Adam on iki, karşılık ver.
+  03  Adam on iki, durumunu bildir.
+  04  Adam on iki, yaralın var mı?
+  05  Adam on iki, soldan dolan, dikkatini dağıt.
+  06  Adam on iki, geri çekil, özel ekip geliyor.
+
+[emircatismaL]
+  01  Lincoln yedi, siperde kal.
+  02  Lincoln yedi, karşılık ver.
+  03  Lincoln yedi, durumunu bildir.
+  04  Lincoln yedi, yaralın var mı?
+  05  Lincoln yedi, soldan dolan, dikkatini dağıt.
+  06  Lincoln yedi, geri çekil, özel ekip geliyor.
+
+[emirsabitA]
+  01  Adam on iki, arka çıkışı tut.
+  02  Adam on iki, yerini al ve bekle.
+  03  Adam on iki, teslim ol çağrısı yap.
+  04  Adam on iki, görüş açını koru.
+  05  Adam on iki, acele etme, çember kapanıyor.
+
+[emirsabitL]
+  01  Lincoln yedi, arka çıkışı tut.
+  02  Lincoln yedi, yerini al ve bekle.
+  03  Lincoln yedi, teslim ol çağrısı yap.
+  04  Lincoln yedi, görüş açını koru.
+  05  Lincoln yedi, acele etme, çember kapanıyor.
+
+[emirtakipA]
+  01  Adam on iki, takibi sen yönet.
+  02  Adam on iki, arkasından ayrılma.
+  03  Adam on iki, paralel yoldan önüne geç.
+  04  Adam on iki, aracın konumunu bildir.
+  05  Adam on iki, mesafeyi koru, sıkıştırma.
+  06  Adam on iki, önündeki kavşağı kapat.
+  07  Adam on iki, ikinci ekip arkanda.
+  08  Adam on iki, hızını düşür, önden kesiyoruz.
+
+[emirtakipL]
+  01  Lincoln yedi, takibi sen yönet.
+  02  Lincoln yedi, arkasından ayrılma.
+  03  Lincoln yedi, paralel yoldan önüne geç.
+  04  Lincoln yedi, aracın konumunu bildir.
+  05  Lincoln yedi, mesafeyi koru, sıkıştırma.
+  06  Lincoln yedi, önündeki kavşağı kapat.
+  07  Lincoln yedi, ikinci ekip arkanda.
+  08  Lincoln yedi, hızını düşür, önden kesiyoruz.
+
+[emiryayaA]
+  01  Adam on iki, araçtan in, yaya takip et.
+  02  Adam on iki, sokağın öbür ucunu tut.
+  03  Adam on iki, önüne geç, yolunu kapat.
+  04  Adam on iki, gözünü ondan ayırma.
+  05  Adam on iki, sağdan dolaş.
+  06  Adam on iki, yalnız yaklaşma, destek yanında.
+
+[emiryayaL]
+  01  Lincoln yedi, araçtan in, yaya takip et.
+  02  Lincoln yedi, sokağın öbür ucunu tut.
+  03  Lincoln yedi, önüne geç, yolunu kapat.
+  04  Lincoln yedi, gözünü ondan ayırma.
+  05  Lincoln yedi, sağdan dolaş.
+  06  Lincoln yedi, yalnız yaklaşma, destek yanında.
+
+[emiryoldaA]
+  01  Adam on iki, ihbara en yakın sensin, yönel.
+  02  Adam on iki, varış süreni bildir.
+  03  Adam on iki, olay yerine kuzeyden yaklaş.
+  04  Adam on iki, ilk sen varırsan bekle, destek geliyor.
+  05  Adam on iki, konumunu görüyorum, devam et.
+  06  Adam on iki, neredesin, cevap ver.
+
+[emiryoldaL]
+  01  Lincoln yedi, ihbara en yakın sensin, yönel.
+  02  Lincoln yedi, varış süreni bildir.
+  03  Lincoln yedi, olay yerine kuzeyden yaklaş.
+  04  Lincoln yedi, ilk sen varırsan bekle, destek geliyor.
+  05  Lincoln yedi, konumunu görüyorum, devam et.
+  06  Lincoln yedi, neredesin, cevap ver.
+
+[gece]
+  01  Hava karanlık, fenerlerinizi kullanın.
+  02  Gece görüşü olan ekipler öne geçsin.
+  03  Karanlıkta dikkatli olun, şahıs saklanıyor olabilir.
+  04  Sokak lambası olmayan yerlere ışık tutun.
+  05  Gece ekipleri de aramaya katılsın.
+  06  Görüş düşük, acele edip hata yapmayın.
+  07  Karanlıktan faydalanıyor, projektör getirin.
+  08  Gece vakti sokaktaki herkesi kontrol edin.
+
+[guney]
+  01  Şüpheli güneye ilerliyor.
+  02  Güney yönünde kaçış var, önünü kesin.
+  03  Ekipler güneye yönelsin.
+  04  Son bilgi, şahıs güneye gidiyor.
+  05  Güneydeki ekipler hazır olsun, size geliyor.
+  06  Yön güney, tekrar ediyorum, yön güney.
+
+[guneybati]
+  01  Şüpheli güneybatıya ilerliyor.
+  02  Güneybatı yönünde kaçış var.
+  03  Ekipler güneybatıya kaysın.
+  04  Şahıs güneybatıya döndü, takip edin.
+  05  Güneybatı çıkışlarını kapatın.
+
+[guneydogu]
+  01  Şüpheli güneydoğuya ilerliyor.
+  02  Güneydoğu yönünde kaçış var.
+  03  Ekipler güneydoğuya kaysın.
+  04  Şahıs güneydoğuya döndü, takip edin.
+  05  Güneydoğu çıkışlarını kapatın.
+
+[hava]
+  01  Şüpheli hava aracıyla kaçıyor, hava birimine bilgi verin.
+  02  Şahıs havalandı, radar takibi istiyoruz.
+  03  Hava sahası uyarıldı, şüpheli uçuyor.
+  04  İniş yapabileceği yerleri tutun.
+  05  Yer ekipleri, gökyüzünü izleyin, konum bildirin.
+  06  Havaalanına haber verin, kaçak bir uçuş var.
+
+[havadestegi]
+  01  Hava desteği kalkış yaptı.
+  02  Helikopter yolda, birazdan üzerinizde olur.
+  03  Hava birimi takibe katılıyor.
+  04  Yer ekipleri, helikopterin yönlendirmesini dinleyin.
+  05  Gökyüzünde gözümüz var, rahat olun.
+  06  Hava desteği onaylandı, konum gönderildi.
+
+[hiz150]
+  01  Hız yüz elliyi geçti, siviller tehlikede.
+
+[hizli]
+  01  Araç yüksek hızla ilerliyor, trafiğe dikkat edin.
+  02  Aracın hızı çok yüksek, çarpma riski var.
+  03  Hız sınırının çok üstünde, takip mesafesini açın.
+  04  Bu hızda kaza kaçınılmaz, ambulans hazır beklesin.
+  05  Şüpheli gaza sonuna kadar basıyor, önden kesin.
+  06  Yolu boşaltın, araç çok hızlı geliyor.
+  07  Ekipler, kendinizi riske atmayın, hız çok yüksek.
+  08  Araç uçarcasına gidiyor, ileride barikat kurun.
+  09  Radar rekor hız ölçtü, bu araç duracak gibi değil.
+  10  Yetişemiyorsanız önden ekip yönlendireceğiz.
+  11  Aşırı hız ihbarları yağıyor, aracı durdurun.
+
+[icerde]
+  01  Bütün çıkışları tutun, şahıs içeride kaldı.
+  02  Şüpheli bir binanın içinde, çıkışları tutun.
+  03  Şahıs içeride, kapıları kapatın.
+  04  Bina kuşatılsın, kimse tek başına girmesin.
+  05  İçeri girmeden önce desteği bekleyin.
+  06  Şüpheli kapalı alanda, pencereleri izleyin.
+  07  Binadaki sivilleri dışarı çıkarın.
+  08  Ön ve arka kapıya birer ekip geçsin.
+  09  İçeriden çıkarsa hemen bildirin.
+
+[ihbar]
+  01  Merkezden tüm ekiplere, bölgenizde bir suç ihbarı var.
+  02  Tüm birimlerin dikkatine, vatandaştan ihbar aldık.
+  03  Merkez konuşuyor, şüpheli bir şahıs bildirildi.
+  04  Bölgede asayiş olayı var, devriye ekipleri kontrol etsin.
+  05  Yeni bir ihbar geldi, en yakın ekip cevap versin.
+  06  Müsait ekipler, olay yerine yönelin.
+  07  İhbar hattına peş peşe aramalar geliyor, bir ekip baksın.
+  08  Görgü tanığı bir olay bildirdi, konum ekranınızda.
+  09  Merkezden devriyelere, dikkatli yaklaşın, durum net değil.
+  10  Bir vatandaş yardım istiyor, yakındaki ekip geçsin.
+  11  Olay ihbarı aldık, ayrıntılar birazdan gelecek.
+  12  Bölgedeki ekipler, şüpheli bir durum var.
+  13  Merkez, bir ihbar daha geçiyor, not alın.
+  14  Çevre sakinleri şikâyetçi, bir ekip yönlendirin.
+  15  Tüm devriyeler, telsiz başında kalın, ihbar var.
+  16  Kimliği belirsiz bir şahıs olay çıkarmış, bakılsın.
+  17  Acil çağrı merkezinden aktarılan bir ihbar var.
+  18  Merkezden sahaya, olay yerine ekip lazım.
+  19  Bölgede kargaşa bildiriliyor, kontrol edin.
+  20  Güvenlik görevlisi polis çağırdı, bir ekip gitsin.
+  21  İhbar doğrulandı, ekipler yola çıksın.
+  22  Şahıs hâlâ olay yerinde olabilir, dikkat.
+  23  En yakın iki ekip, bu ihbarı siz alın.
+  24  Merkez, polis müdahalesi gereken bir olay bildiriyor.
+
+[ilktemas]
+  01  Ekipler şüpheliyi gördü, müdahale başlasın.
+  02  Olay yerindeki ekip şahsı teşhis etti.
+  03  Şüpheli tespit edildi, çevresini kapatın.
+  04  İlk ekip vardı, şüpheli görüş alanında.
+  05  Şahıs bulundu, diğer ekipler desteğe geçsin.
+  06  Göz teması var, uyarı yapın.
+  07  Tamam, şüpheli o. Dikkatli yaklaşın.
+  08  Ekip şahısla karşı karşıya, destek hızlansın.
+  09  Şüpheliyi gören ekip konumunu sabit tutsun.
+  10  Olay yerine ulaşıldı, şahıs orada.
+  11  Şahıs kaçarsa yönünü hemen bildirin.
+  12  Teşhis tamam, kontrol altına alın.
+
+[kayip]
+  01  Şüphelinin izini kaybettik, son görüldüğü yeri arayın.
+  02  Göz teması yok, ekipler bölgeye dağılsın.
+  03  Şahıs gözden kayboldu, çevredeki araçları kontrol edin.
+  04  Takip koptu, konumu olan ekip var mı?
+  05  Merkez, şüpheliyi göremiyor, sahadan bilgi bekliyoruz.
+  06  İzi kaybolduysa çember kurun, uzaklaşamaz.
+  07  Kameralarda görünmüyor, sokaklara bakın.
+  08  Son bilinen konumdan başlayarak arayın.
+  09  Şüpheli bizi atlattı, aramayı başlatın.
+  10  Görüntü kesildi, kim görüyorsa bildirsin.
+  11  Nasıl kaybettiniz? Hemen bölgeyi tarayın.
+  12  Şahıs bir yere girmiş olabilir, kapıları kontrol edin.
+  13  Temas kesildi, bütün çıkışları tutun.
+  14  Şüpheliyi gören var mı? Cevap verin.
+  15  Görüşü kaybettik, son yönünü bildirin.
+  16  Ekiplerden temas yok, aramaya geçiyoruz.
+  17  Son konumun çevresine dağılın.
+  18  Az önce görüş alanındaydı, uzakta değil.
+  19  Şahıs şu an görünmüyor, dikkatli ilerleyin.
+  20  Temas kesildi, yeni konum bekliyorum.
+  21  Kimse göremiyorsa aramayı başlatın.
+  22  Takipteki ekip, şüpheliyi hâlâ görüyor musun?
+  23  Görüş yok, herkes olduğu yerin çevresine baksın.
+
+[kaza]
+  01  Şüpheli kaza yaptı, ekipler yaklaşsın.
+  02  Kaçan araç çarptı, durumu bildirin.
+  03  Araç hasar aldı, fazla uzağa gidemez.
+  04  Araç bir yere vurdu, bu fırsatı kaçırmayın.
+  05  Şüpheli kazaya rağmen devam ediyor.
+
+[keskin]
+  01  Şahıs nişancı, başınızı eğik tutun.
+  02  Şüphelide dürbünlü tüfek var, başınızı eğin.
+  03  Uzaktan ateş ediyor, açık alandan çıkın.
+  04  Keskin nişancı tüfeği bildirildi, siperde kalın.
+  05  Menzili uzun, çatıları kullanmayın.
+  06  Dürbünlü silah doğrulandı, kimse ayağa kalkmasın.
+  07  Şahıs uzaktan ateş ediyor, duman kullanın.
+
+[kodcatisma]
+  01  Queen bir, çatışma var, onay bekliyorum.
+  02  Queen bir, özel ekip talep ediyorum.
+  03  Mary dört, bölgeyi trafiğe kapat.
+
+[kodtakip]
+  01  Mary dört, ara yolları kapat.
+  02  Mary dört, trafiği durdur.
+  03  Queen bir, şüpheli hâlâ kaçıyor, bilginiz olsun.
+  04  Mary dört, önden git, yolu aç.
+  05  Queen bir, takip için onayınızı bekliyorum.
+
+[kuzey]
+  01  Şüpheli kuzeye ilerliyor.
+  02  Kuzey yönünde kaçış var, önünü kesin.
+  03  Ekipler kuzeye yönelsin.
+  04  Son bilgi, şahıs kuzeye gidiyor.
+  05  Kuzeydeki ekipler hazır olsun, size geliyor.
+  06  Yön kuzey, tekrar ediyorum, yön kuzey.
+
+[kuzeybati]
+  01  Şüpheli kuzeybatıya ilerliyor.
+  02  Kuzeybatı yönünde kaçış var.
+  03  Ekipler kuzeybatıya kaysın.
+  04  Şahıs kuzeybatıya döndü, takip edin.
+  05  Kuzeybatı çıkışlarını kapatın.
+
+[kuzeydogu]
+  01  Şüpheli kuzeydoğuya ilerliyor.
+  02  Kuzeydoğu yönünde kaçış var.
+  03  Ekipler kuzeydoğuya kaysın.
+  04  Şahıs kuzeydoğuya döndü, takip edin.
+  05  Kuzeydoğu çıkışlarını kapatın.
+
+[motosiklet]
+  01  Şüpheli motosikletle kaçıyor, ara sokaklara dikkat.
+  02  İki tekerlekli takibi zor, önünü kesin.
+  03  Motosikletli ekipler takibe katılsın.
+  04  Dar geçitleri kapatın, motosiklet oradan geçer.
+  05  Motosikletli şüpheli hâlâ hareket halinde.
+  06  Motosiklete çarpmayın, önünü kesin.
+  07  Takipteki ekip, motosikletle mesafeni koru.
+  08  İki tekerin üstünde kaçıyor, gözden kaybetmeyin.
+  09  Motosikletli ekiplerimiz yola çıktı.
+  10  Motosiklet hızlı dönebilir, hazırlıklı olun.
+  11  Bu motosikleti arabayla yakalamak zor, çember kurun.
+  12  Motosikletli şahsı önden karşılayın.
+
+[oldu]
+  01  Şahıs etkisiz hale getirildi, ambulans yönlendirin.
+  02  Şüpheli yerde, sağlık ekibi gelsin.
+  03  Tehdit ortadan kalktı, olay yerini kapatın.
+  04  Şüpheli hareketsiz, dikkatli yaklaşın.
+  05  Olay yeri inceleme ekibi yola çıktı.
+
+[olducatisma]
+  01  Şahıs vuruldu, nabzını kontrol edin.
+  02  Çatışma bitti, yaralılara yardım edin.
+  03  Her şey bitti, silahını uzaklaştırın.
+
+[once]
+  01  Olay büyüyor, yakın birimler bölgeye yönelsin.
+  02  Durum tırmanıyor, ek ekip gönderiyoruz.
+  03  Merkezden ekiplere, şahıs saldırgan.
+  04  İkinci seviye olay, yakın ekipler kayıtsız kalmasın.
+  05  Olay büyüdü, ek ekip yönlendiriyorum.
+  06  İhbarın önceliği yükseltildi, hızlanın.
+  07  Olay yerine ilk varan ekip durumu bildirsin.
+  08  İkinci ihbar da geldi, durum ciddi.
+  09  Henüz olay yerinde ekibimiz yok, acele edin.
+  10  Şahıs hakkında birden fazla ihbar var, takviye çıkıyor.
+  11  Olay yerine iki ekip daha gönderiyorum.
+  12  Dikkat, ihbar acil koduna çevrildi.
+  13  Varan ekip tek başına müdahale etmesin, desteği beklesin.
+  14  Görgü tanıkları şahsın hâlâ orada olduğunu söylüyor.
+  15  Bölgeye giden bütün ekipler, sirenleri açın.
+  16  Bu ihbar diğerlerinin önüne geçti, yönelin.
+
+[pompali]
+  01  Şüphelide pompalı tüfek var.
+  02  Pompalıyla ateş ediyor, yakınına girmeyin.
+  03  Silahı pompalı, uzaktan müdahale edin.
+  04  Av tüfeği ya da pompalı, mesafe bırakın.
+  05  Pompalı doğrulandı, dar yerde karşısına çıkmayın.
+  06  Yakın mesafede çok tehlikeli, geri çekilin.
+
+[sabit]
+  01  Şüpheli bulunduğu yerde bekliyor, çevresini sarın.
+  02  Şahıs konumunu koruyor, acele etmeyin.
+  03  Hareket yok, ekipler yerini alsın.
+  04  Şüpheli kaçmıyor, çemberi tamamlayın.
+  05  Şüpheli aynı noktada, konum değişmedi.
+  06  Pazarlık ekibi yolda, müdahale etmeyin.
+  07  Çevredeki binaları boşaltın.
+  08  Teslim ol çağrısını tekrarlayın.
+  09  Şüpheli köşeye sıkıştı, dikkatli olun.
+  10  Ekipler görüş açısını kaybetmesin.
+  11  Şahıs bir şey bekliyor gibi, tetikte olun.
+  12  Yavaş yavaş yaklaşın, ani hareket yok.
+
+[seri]
+  01  Şüphelide otomatik silah var, siper alın.
+  02  Seri ateş ediyor, açıkta kimse kalmasın.
+  03  Şahsın elinde uzun namlulu silah var.
+  04  Otomatik silah doğrulandı, özel ekip çıkıyor.
+  05  Taranıyorsunuz, araçların arkasına geçin.
+  06  Uzun namluluyla ateş ediyor, mesafeyi artırın.
+  07  Ateş gücü yüksek, yalnız yaklaşmayın.
+  08  Şarjör değiştirmesini bekleyin, sonra ilerleyin.
+
+[seviye2]
+  01  Şüpheli polise karşı geldi, ikinci ekip yola çıksın.
+  02  Şahıs teslim olmuyor, çevredeki ekipler desteğe geçsin.
+  03  Şüpheli uyarılara uymuyor, dikkatli olun.
+  04  Tek ekip yetmedi, takviye yola çıktı.
+  05  Şüpheli kaçmaya çalışıyor, çıkışları tutun.
+  06  Memura mukavemet var, destek şart.
+  07  Olay yerindeki ekip yardım istiyor.
+  08  Şahsın durmaya niyeti yok, sayıyı artırıyoruz.
+
+[seviye3]
+  01  Takviye ekipler yolda, şüphelinin önünü kesin.
+  02  Çevre yollarını tutun, bölgeden çıkmasına izin vermeyin.
+  03  Olay ciddi, çelik yeleksiz yaklaşmayın.
+  04  Bölgedeki bütün ekipler bu olaya yönelsin.
+  05  Merkez, olay seviyesini yükseltiyor.
+  06  Kontrol noktaları kuruluyor, giriş çıkışları izleyin.
+  07  Şahıs çok tehlikeli, yalnız hareket etmeyin.
+  08  Komşu bölgelerden de ekip istedik.
+  09  Bu şahıs mutlaka yakalanacak, bütün ekipler görevde.
+  10  Olay kontrolden çıkıyor, hızlı davranın.
+
+[seviye4]
+  01  Özel harekât yönlendirildi, ekipler mesafesini korusun.
+  02  Durum ciddi, bütün müsait birimler olay yerine.
+  03  Yollara barikat kuruluyor, sivilleri uzaklaştırın.
+  04  Özel ekipler sahaya iniyor, alanı açın.
+  05  Bölge kapatıldı, kimse girip çıkmasın.
+  06  Şüpheli ağır tehdit, tam teçhizat şart.
+  07  Merkez, dördüncü seviye alarm veriyor.
+  08  Zırhlı araçlar yola çıktı.
+  09  Bütün izinler iptal, herkes görev başına.
+  10  Keskin nişancılar yerini alıyor, hattı açık tutun.
+  11  Şehrin bu yakasını kapatıyoruz, çemberi daraltın.
+
+[seviye5]
+  01  Kırmızı alarm. Tüm birimler, tekrar ediyorum, tüm birimler bölgeye.
+  02  Şüpheli her ne pahasına olursa olsun durdurulacak.
+  03  Bütün devriyeler görevini bırakıp desteğe geçsin.
+  04  En yüksek alarm seviyesindeyiz, bu bir tatbikat değil.
+  05  Elimizdeki her ekip bu şahsın peşinde.
+  06  Merkezden herkese, şehirdeki bütün birimler harekete geçsin.
+  07  Durum olağanüstü, bütün birimler emir beklemeden gelsin.
+  08  Bu şahıs tek başına bir ordu gibi, hafife almayın.
+  09  Ağır silahlı ekipler yolda, dayanın.
+  10  Bütün frekanslar bu olaya ayrıldı.
+  11  Şehir alarmda, çemberi asla açmayın.
+
+[silahsesi]
+  01  Silah sesleri ihbar ediliyor, bölgeyi kapatın.
+  02  Merkez, silahlı saldırgan alarmı veriyor.
+  03  Bölgeden silah sesi ihbarı geliyor.
+  04  Vatandaşlar silah sesi duyduğunu bildiriyor.
+  05  Silah sesleri var, ekipler dikkatli yaklaşsın.
+  06  Peş peşe silah sesi bildirildi, kaynağı belli değil.
+  07  Şahıs silahlı olabilir, yeleksiz gitmeyin.
+  08  Ateş eden kişi henüz görülmedi, gözünüz açık olsun.
+  09  Silah sesi ihbarları arttı, takviye çıkarıyorum.
+  10  Bölgede biri ateş ediyor, sivilleri uyarın.
+  11  Silahlı şahıs ihbarı, bütün ekipler dikkat.
+  12  Ateş sesleri olay yerinden geliyor, temkinli olun.
+  13  Varan ekip aracından hemen inmesin, ateş edilmiş.
+  14  İhbar eden kişi saklanmış, silah sesini hâlâ duyuyor.
+
+[suda]
+  01  Şüpheli suya atladı, kıyıyı tutun.
+  02  Suda hareket var, ışık tutun.
+  03  Nereden çıkacağını tahmin edin, orada bekleyin.
+  04  Şüpheli suda, uzağa gidemez.
+  05  Şüpheli suda, kıyıdan takip edin.
+  06  Yüzmeye başladı, iki yakayı da tutun.
+  07  Suya girdi, çıkacağı yeri izleyin.
+  08  Şahıs yüzüyor, yavaş hareket edecek.
+  09  Suda, ekipler kıyı boyunca ilerlesin.
+  10  Sudan çıkınca hazır olun.
+
+[sudauzun]
+  01  Şahıs yüzerek kaçıyor, bot yönlendirin.
+
+[tabanca]
+  01  Şüphelide tabanca var, dikkatli olun.
+  02  Şahıs tabancayla ateş ediyor.
+  03  Silahı tabanca, mesafenizi koruyun.
+  04  Elinde tabanca var, siperden çıkmayın.
+  05  Tabancalı şahıs, kalkanlı ekip öne geçsin.
+  06  Tek silah, tabanca. Şarjör değiştirirken yaklaşın.
+  07  Görgü tanığı doğruladı, silahı tabanca.
+  08  Tabanca menzilinin dışında kalın.
+
+[tekne]
+  01  Şüpheli denize açıldı, sahil ekipleri harekete geçsin.
+  02  Tekneyle kaçış var, sahil güvenliğe bilgi verildi.
+  03  Şüpheli su yolunu kullanıyor, iskeleleri tutun.
+  04  Tekne kıyıdan uzaklaşıyor, takip botu lazım.
+  05  Marinaları kontrol edin, karaya çıkabilir.
+  06  Su üzerinde takip başladı, kıyı ekipleri hazır olsun.
+  07  Şüpheli teknede, köprü altlarını izleyin.
+  08  Sahil şeridindeki ekipler, denizi gözleyin.
+
+[uzun]
+  01  Bu kovalamaca çok uzadı, artık bitirin.
+  02  Ekipler yoruldu, yeni devriyeler devralıyor.
+  03  Dakikalardır peşindeyiz, hâlâ kaçıyor.
+  04  Amirler durumu yakından takip ediyor.
+  05  Haber helikopterleri geldi, dikkatli olun.
+  06  Bu şahıs hepimizi peşinden koşturuyor.
+  07  Basın olayı canlı veriyor, hata istemiyorum.
+  08  Uzun süredir takipteyiz, yakıt durumunuzu bildirin.
+
+[yakalandi]
+  01  Şüpheli gözaltına alındı, ekiplerin eline sağlık.
+  02  Şahıs yakalandı, olay yeri güvenli.
+  03  Kelepçe takıldı, araç hazırlansın.
+  04  Şüpheli teslim oldu, merkeze getirin.
+  05  Operasyon başarılı, şahıs elimizde.
+  06  Yakalama tamam, bütün ekiplere teşekkürler.
+  07  Haklarını okuyun ve merkeze intikal edin.
+  08  Şahıs gözaltında, alarmı kaldırıyoruz.
+
+[yarali]
+  01  Şüpheli polise zarar verdi, tedbiri elden bırakmayın.
+  02  Kayıplarımız var, çok dikkatli olun.
+  03  Yaralı memur var, ambulans yolda.
+  04  Yaralıları güvenli bölgeye çekin.
+  05  Çevre hastaneler uyarıldı, yaralı gelebilir.
+  06  Memur vuruldu, sağlık ekibi yola çıktı.
+  07  Yaralı ekibe destek verin.
+  08  Yaralı memurun durumu nedir?
+  09  Bir memurumuz yerde, önceliğimiz onu çıkarmak.
+  10  Ambulans yakında, yolu açık tutun.
+  11  Yaralıya ulaşana kadar koruma ateşi açın.
+  12  Memura isabet var, tekrar ediyorum, memura isabet var.
+  13  Yaralı ekip, sizi duyuyorum, dayanın.
+  14  Vurulan memur için helikopter ambulans istedim.
+  15  Kimse yaralıyı yalnız bırakmasın.
+  16  Arkadaşımız yaralandı, bu iş burada bitecek.
+  17  Hastane hazır, yaralıyı getirin.
+
+[yaya]
+  01  Şüpheli yaya olarak kaçıyor, çevreyi sarın.
+  02  Yaya takip başladı, ekipler sokak başlarını tutsun.
+  03  Şahıs koşarak uzaklaşıyor, önünü kesin.
+  04  Yaya kaçış var, ara sokaklara bakın.
+  05  Köpekli ekip olay yerine yönlendirildi.
+  06  Bahçe duvarlarına ve çatılara dikkat edin.
+  07  Yaya ekipler iki koldan yaklaşsın.
+  08  Metro ve otobüs duraklarını kontrol edin.
+  09  Kovalayan ekip, yönünü bildirsin.
+  10  Şahıs yorulacak, baskıyı sürdürün.
+  11  Kapalı alanlara girmesine izin vermeyin.
+  12  Yaya şüpheli için iki ekip daha yolda.
+  13  Araçlı ekipler, yaya takibe paralel gidin.
+  14  Şüpheli koşuyor, peşini bırakmayın.
+  15  Koşan şahsı önden karşılayın.
+  16  Yaya takip sürüyor, yönünü bildirin.
+  17  Şahıs yaya, araçlar çevre yolları tutsun.
+  18  Koşmaya devam ediyor, iki ekip daha yaklaşsın.
+  19  Takip eden memur, nefesini koru, destek geliyor.
+  20  Şüpheli yaya, önünü araçla kesin.
+  21  Kovalayan ekip, silahına dikkat et.
+  22  Şahıs durmuyor, çemberi öne kaydırın.
+  23  Yayan kaçıyor, uzağa gidemez.
+  24  Köpekli ekip hazır, yön bekliyor.
+  25  Yaya kaçan şahsı yalnız kovalamayın.
+  26  Koşuyor ama görüş alanımızda, sakin olun.
+  27  Arkasından değil, yanlardan yaklaşın.
+
+[yoldisi]
+  01  Araç yoldan çıktı, takibi bırakmayın.
+  02  Şüpheli yol dışında ilerliyor, dikkatli olun.
+  03  Araç yoldan ayrıldı, çıkışları tutun.
+  04  Yol dışına çıktı, etrafından dolaşın.
+  05  Araç yolda değil, konumunu bildirin.
+  06  Yoldan saptı, önünü başka yönden kesin.
+  07  Şüpheli yolu kullanmıyor, yayalara dikkat.
+  08  Araç yoldan uzaklaşıyor, gözden kaybetmeyin.
+
+===== EKİPLER (Emirhan; Berke aynı cümleleri Adam 12 olarak söyler) =====
+
+[agir]
+  01  Ağır silahı var, özel ekip gönderin!
+  02  Patlayıcı kullanıyor, kaçın!
+  03  Merkez, ağır silahı var!
+  04  Araçtan uzaklaşın, patlayacak!
+  05  Bu silaha karşı koyamayız!
+
+[aractanindi]
+  01  Merkez, araçtan indi, yaya kovalıyorum!
+  02  Merkez, araçtan indi!
+  03  İndi, ben de iniyorum!
+  04  Lincoln yedi, şahıs artık yaya!
+  05  Araçtan çıktı, peşine düşüyorum!
+
+[arama]
+  01  Bu sokak temiz, bir sonrakine geçiyorum.
+  02  Otoparka bakıyoruz, şimdilik bir şey yok.
+  03  Bir hareket gördüm, bakıyorum. Yok, kediymiş.
+  04  Çevredekilere soruyoruz, gören olmamış.
+  05  Merkez, çöp konteynerlerinin arkasına da baktık, boş.
+  06  Aramaya devam, buralarda bir yerde.
+  07  Burada da yok, çemberi genişletelim.
+  08  Gözünüzü dört açın, uzaklaşmış olamaz.
+  09  Lincoln yedi, bu taraf temiz.
+  10  Merkez, henüz bir şey yok.
+  11  Lincoln yedi, sokakları dolaşıyorum.
+  12  Çevredekilere soruyorum, gören yok.
+  13  Merkez, aramaya devam ediyorum.
+  14  Lincoln yedi, bir tur daha atıyorum.
+  15  Şüpheli birine baktım, o değilmiş.
+  16  Buralarda olmalı, bırakmıyorum.
+
+[bulundu]
+  01  Buldum! Merkez, şüpheli burada!
+  02  İşte orada, kaçıyor!
+  03  Gördüm onu, takibe başlıyorum!
+  04  Merkez, yine bizde, konumu geçiyorum.
+  05  Şüpheliyle göz teması, tekrar ediyorum, göz teması!
+  06  Evet, bu o, eşkâle uyuyor!
+  07  Tam karşıma çıktı, ekipler gelsin!
+  08  Bu sefer elimizden kaçamaz, buldum!
+  09  Lincoln yedi, şüpheliyi yeniden gördüm!
+  10  Merkez, işte orada!
+  11  Buldum, konumumu takip edin!
+  12  Yine karşımda, kaçırmayacağım!
+  13  Lincoln yedi, temas yeniden sağlandı.
+  14  Merkez, gördüm, ekipler bana gelsin!
+
+[bulundusaklan]
+  01  Saklandığı yerden çıktı, peşindeyim!
+  02  Merkez, burada saklanıyormuş!
+  03  Lincoln yedi, gizlendiği yeri buldum!
+  04  Saklandığı yerden çıkıyor!
+  05  Buldum, saklanmış bekliyor!
+  06  Merkez, meğer buradaymış!
+  07  Çık oradan! Merkez, buldum!
+
+[catisma]
+  01  Ateş açtı, siper alın!
+  02  Merkez, ateş altındayız, destek lazım!
+  03  Şüpheli silahlı, tekrar ediyorum, silahlı!
+  04  Karşılık veriyoruz, çok yakında!
+  05  Aracın arkasındayım, oradan çıkamıyorum!
+  06  Çatışma şiddetli, bölgeyi boşaltın!
+  07  Üzerimize sıkıyor, geri çekiliyoruz!
+  08  Sağ taraftan dolanıyorum, beni koruyun!
+  09  Merkez, bu adam eğitimli, dikkatli olun!
+  10  Yerimizi biliyor, konum değiştiriyoruz!
+  11  Onu görüyorum, atış açım yok!
+  12  Sivilleri uzaklaştırın, burası çok sıcak!
+  13  Merkez, Lincoln yedi, ateş altındayım!
+  14  Ateş ediyor, karşılık veriyorum!
+  15  Lincoln yedi, siperdeyim, destek gelsin!
+  16  Sıkmayı bırakmıyor!
+  17  Silahını bırak! Bırak silahını!
+  18  Merkez, çatışmadayız!
+  19  Görüyorum onu, ateş ediyorum!
+  20  Lincoln yedi, buradan çıkamıyorum!
+  21  Beni koru, ilerliyorum!
+  22  Biri yan taraftan dolansın!
+
+[catismauzun]
+  01  Takviye nerede kaldı, sıkıştık burada!
+  02  Şarjörüm azaldı, acele edin!
+  03  Ateş kesilmiyor, takviye şart!
+
+[cember]
+  01  Etrafını sardık, çıkışları tuttuk.
+  02  Kaçacak yeri kalmadı, çember tamam.
+  03  Dört bir yanı tuttuk.
+  04  Lincoln yedi, çember kapandı.
+  05  Merkez, kaçacak yol bırakmadık.
+  06  Herkes yerini aldı, şahıs ortada.
+  07  Çıkışlar bizde.
+
+[cevapemir]
+  01  Lincoln yedi, anlaşıldı.
+  02  Tamam merkez, hallediyorum.
+  03  Lincoln yedi, hemen yapıyorum.
+  04  Anlaşıldı merkez, gidiyorum.
+  05  Lincoln yedi, duydum, geçiyorum.
+  06  Emredersiniz merkez.
+  07  Lincoln yedi, tamamdır.
+  08  Anlaşıldı, haber veririm.
+  09  Tamam merkez, bende.
+  10  Lincoln yedi, alındı.
+
+[hizli]
+  01  Merkez, hızı çok yüksek, yetişmekte zorlanıyoruz!
+  02  Uçuyor resmen, bu hızda takip tehlikeli!
+  03  İbreyi sonuna kadar dayadım, hâlâ açılıyor!
+  04  Bu hızla bir yere vuracak, dikkat!
+  05  Çok hızlı, önden kesmeniz lazım!
+  06  Merkez, mesafe açılıyor, ileride ekip var mı?
+
+[icerde]
+  01  Kapıyı tutuyorum, içeriden çıkamaz.
+  02  Merkez, bir binaya girdi!
+  03  İçeride, kapıyı tutuyorum.
+  04  Lincoln yedi, binanın önündeyim.
+  05  Arka kapıya biri geçsin.
+  06  İçeriyi göremiyorum, bekliyorum.
+  07  Girmek için destek istiyorum.
+
+[ilktemas]
+  01  Merkez, şüpheliyi gördüm!
+  02  Lincoln yedi, şahıs tam karşımda.
+  03  Görüyorum onu, yaklaşıyorum.
+  04  Merkez, tarife uyan biri var, o olmalı.
+  05  Şüpheli görüş alanımda, uyarı yapıyorum.
+  06  Lincoln yedi, temas sağlandı.
+  07  Polis! Olduğun yerde kal!
+  08  Merkez, şahıs burada, destek hızlansın.
+  09  Olay yerindeyim, şüpheliyi gördüm.
+  10  Lincoln yedi, şüpheli önümde, müdahale ediyorum.
+  11  Ellerini göreyim! Merkez, şahsı buldum.
+  12  Evet merkez, şahıs bu.
+
+[kayip]
+  01  Merkez, onu kaybettik.
+  02  Göz temasım yok, bir anda kayboldu.
+  03  Lanet olsun, elimizden kaçtı.
+  04  Burada kimse yok, izini kaybettim.
+  05  Nereye gittiğini göremedim.
+  06  Sokak boş, buraya girmişti.
+  07  Takip koptu, bölgeyi tarıyoruz.
+  08  Kaybettik, son görüldüğü yerdeyim.
+  09  Bizi atlattı, tekrar ediyorum, bizi atlattı.
+  10  Merkez, elimizde bir şey yok, izi soğudu.
+  11  Lincoln yedi, görüşümü kaybettim.
+  12  Merkez, onu göremiyorum.
+  13  Az önce buradaydı.
+  14  Lincoln yedi, şahıs yok, bakıyorum.
+  15  Kim görüyor? Ben kaybettim.
+  16  Merkez, temasım kesildi.
+  17  Son gördüğüm yerdeyim, boş.
+  18  Elimden kaçırdım, arıyorum.
+
+[kayiparac]
+  01  Merkez, araç gözden kayboldu, yardım lazım.
+  02  Merkez, araç görüş alanımdan çıktı.
+  03  Lincoln yedi, aracı kaybettim.
+  04  Hangi yoldan gittiğini göremedim.
+  05  Araç yok, çevreyi dolaşıyorum.
+  06  Bizi geride bıraktı, göremiyorum.
+
+[kaza]
+  01  Merkez, şüpheli kaza yaptı!
+  02  Araç bir yere çarptı, yaklaşıyoruz.
+  03  Çarptı ama devam ediyor, inanılır gibi değil!
+  04  Kontrolü kaybetti, savruldu!
+
+[keskin]
+  01  Uzaktan vuruyor, başını eğ!
+  02  Dürbünlü tüfeği var!
+  03  Nereden sıktığını göremiyorum!
+  04  Açıkta kalma, nişan alıyor!
+
+[pompali]
+  01  Pompalısı var, yaklaşmayın!
+  02  Pompalıyla ateş ediyor!
+  03  Merkez, pompalı tüfek, geri çekiliyorum!
+  04  Yakına girme, pompalı var!
+
+[sabit]
+  01  Merkez, şüpheli yerinden kıpırdamıyor.
+  02  Yaklaşıyoruz, sessiz olun.
+  03  Konumumuzu aldık, emir bekliyoruz.
+  04  Teslim ol çağrısı yaptık, cevap yok.
+  05  Hedef sabit, ön taraf bizde.
+  06  Hareket ederse haber veririm.
+  07  Lincoln yedi, şüpheli yerinde duruyor.
+  08  Görüyorum, hiç kıpırdamıyor.
+  09  Merkez, bekliyor, biz de bekliyoruz.
+  10  Uyarı yapıyorum, cevap vermiyor.
+  11  Lincoln yedi, yerimi aldım.
+  12  Olduğu yerde, gözüm üzerinde.
+  13  Merkez, teslim olmasını söylüyorum.
+  14  Yavaşça yaklaşıyorum.
+
+[seri]
+  01  Mermi yağıyor, başımızı kaldıramıyoruz!
+  02  Otomatik silahı var, yere yatın!
+  03  Tarıyor, kafanı kaldırma!
+  04  Uzun namlulu, siper alın!
+  05  Merkez, seri ateş altındayız!
+  06  Bu ateşte ilerleyemeyiz!
+  07  Durmadan sıkıyor, destek gönderin!
+
+[suda]
+  01  Merkez, suya girdi, yüzüyor!
+  02  Lincoln yedi, kıyıdan takip ediyorum.
+  03  Suda, ben peşinden giremem!
+  04  Merkez, karşı kıyıya biri geçsin.
+  05  Yüzüyor, gözüm üzerinde.
+  06  Lincoln yedi, sudan çıkmasını bekliyorum.
+
+[tabanca]
+  01  Tabancası var, siper alın!
+  02  Elinde tabanca var!
+  03  Tabancayla ateş ediyor!
+  04  Merkez, silahı tabanca, karşılık veriyorum!
+  05  Şarjörü bitiyor olmalı, hazır olun!
+
+[takip]
+  01  Araç önümüzde, takipteyiz.
+  02  Merkez, durmuyor, kovalamaca başladı!
+  03  Araç önümde, plakayı almaya çalışıyorum.
+  04  Dur ihtarına uymadı, peşindeyiz.
+  05  Merkez, bu adam deli gibi sürüyor!
+  06  Önünü kesmeye çalışıyorum, yer açın.
+  07  Takip bizde, konum bildiriyoruz.
+  08  Bir açık bulursa kaçacak, yolu tutun.
+  09  Merkez, barikat şart, böyle duracağı yok.
+  10  Hâlâ görüyorum, takip sürüyor.
+  11  Lincoln yedi takipte, arkasındayım.
+  12  Merkez, Lincoln yedi, aracı görüyorum.
+  13  Siren açık, durmuyor.
+  14  Lincoln yedi, hâlâ peşindeyim.
+  15  Merkez, sürücü beni gördü, kaçıyor.
+  16  Takip sürüyor, mesafem iyi.
+  17  Lincoln yedi, önden kesecek biri lazım.
+  18  Durması için uyardım, dinlemiyor.
+  19  Merkez, aracı kaybetmedim, devam ediyorum.
+  20  Lincoln yedi, destek nerede kaldı?
+  21  Arkasındayım, fırsat kolluyorum.
+  22  Merkez, bu takip uzayacak gibi.
+
+[takipyakin]
+  01  Çok yakınım, bırakmıyorum.
+  02  Arkadan sıkıştırıyorum, öndeki ekip hazır olsun.
+  03  Tamponuna kadar yaklaştım!
+  04  Lincoln yedi, hemen arkasındayım!
+  05  Yanına geçmeye çalışıyorum!
+  06  Çok yakınız, birazdan sıkıştırırım.
+  07  Merkez, neredeyse değeceğim!
+  08  Dibindeyim, bırakmam!
+
+[varis]
+  01  Merkez, olay yerine vardık, etrafa bakıyoruz.
+  02  Merkez, olay yerindeyim, şüpheliyi göremiyorum.
+  03  Vardık, çevreye bakıyoruz.
+  04  Lincoln yedi olay yerinde, henüz temas yok.
+  05  Buradayız, ortalık sakin görünüyor.
+  06  Merkez, şahıs ortada yok, soruyoruz.
+  07  Araçtan indim, etrafı kontrol ediyorum.
+  08  Lincoln yedi, olay yerini dolaşıyorum.
+  09  Vardım, gören birini arıyorum.
+
+[yarali]
+  01  Vurulan var, ambulans gönderin!
+  02  Memur yaralandı, acil yardım!
+  03  Memur vuruldu, memur vuruldu!
+  04  Merkez, ortağım yaralı, ambulans!
+  05  Arkadaşımız yerde, ulaşamıyorum!
+  06  Lincoln yedi, yaralımız var, acele edin!
+  07  Vuruldu, kanaması var!
+  08  Yaralıyı çekmem lazım, koruyun beni!
+  09  Merkez, bir kaybımız olabilir!
+  10  Dayan kardeşim, yardım geliyor!
+  11  Sağlık ekibi nerede kaldı?
+  12  Lincoln yedi, yaralının yanındayım!
+
+[yaya]
+  01  Dur, polis! Merkez, durmuyor!
+  02  İki kişiyiz, peşindeyiz, destek gelsin.
+  03  Nefes nefese kaldım merkez, ama hâlâ görüyorum.
+  04  Merkez, koşuyor, peşindeyim!
+  05  Lincoln yedi, yaya kovalıyorum!
+  06  Dur! Polis! Kaçma!
+  07  Hızlı koşuyor ama görüyorum!
+  08  Arkasındayım, önünü kesin!
+  09  Merkez, yaya takip, destek lazım!
+  10  Lincoln yedi, aradaki mesafe kapanıyor!
+  11  Ekipmanla koşmak kolay değil merkez!
+  12  Hâlâ koşuyor, hiç yorulmadı!
+  13  Biri önüne çıksın!
+  14  Görüşüm var, devam ediyorum!
+  15  Lincoln yedi, koşuyorum, konumumu takip edin!
+  16  Kaçıyor, kaçıyor, öbür taraftan gelin!
+  17  Merkez, durmuyor, ne yapalım?
+
+[yolda]
+  01  İki dakikaya oradayız merkez.
+  02  Ekip yola çıktı, sirenler açık.
+  03  Merkez, biz iki sokak ötedeyiz, geçiyoruz.
+  04  Anlaşıldı merkez, hemen geçiyoruz.
+  05  Tamam merkez, bu ihbar bizde.
+  06  Devriye yakında, kontrol ediyoruz.
+  07  Merkez, Lincoln yedi, ihbarı aldım, yoldayım.
+  08  Lincoln yedi yakında, ben bakıyorum.
+  09  Lincoln yedi, iki dakikaya oradayım.
+  10  Merkez, Lincoln yedi olay yerine dönüyor.
+  11  Lincoln yedi müsait, desteğe geliyorum.
+  12  Lincoln yedi, siren açık, geçiyorum.
+  13  Merkez, Lincoln yedi, trafiği aşınca varırım.
+  14  Lincoln yedi, olay yerine yaklaşıyorum.
+  15  Lincoln yedi, ihbar bende.
+  16  Merkez, Lincoln yedi, eşkâl var mı?
+  17  Henüz varmadık, birazdan oradayız.
+  18  Köşeyi dönünce olay yerindeyim.
+  19  Yaklaşıyoruz, sirenleri kapatıyorum.
+  20  Merkez, varınca bilgi vereceğim.
+
+[yoldisi]
+  01  Merkez, yoldan çıktı!
+  02  Lincoln yedi, yol dışında, peşindeyim.
+  03  Yolu bıraktı, takip ediyorum.
+  04  Merkez, yoldan ayrıldı, dikkatli gidiyorum.
+  05  Lincoln yedi, yol dışına saptı, görüyorum.
+
+===== HELİKOPTER (Hasim) =====
+
+[arac]
+  01  Arkasındaki ekip mesafeyi kapatsın.
+  02  Air bir, aracı takip ediyorum.
+  03  Araç hareket halinde, altımda.
+  04  Merkez, Air bir, araç durmuyor.
+  05  Yer ekipleri, aracın arkasında kalın.
+  06  Air bir, aracın üzerindeyim.
+  07  Sürücü devam ediyor, önünü kesin.
+  08  Aracı görüyorum, aceleye gerek yok.
+  09  Air bir, aracın yönünü bildireceğim.
+  10  Kaçan araç kameramda.
+  11  Merkez, araç hâlâ yolda, takipteyim.
+
+[ates]
+  01  Ateş altındayız, irtifa alıyoruz!
+  02  Bize ateş ediyor, geri çekiliyorum!
+  03  İsabet aldık, durumumuzu kontrol ediyorum!
+  04  Merkez, helikoptere ateş açıldı!
+  05  Mermiler gövdeye geldi, yükseliyorum!
+  06  Hedef bizi vuruyor, mesafeyi açıyoruz!
+  07  Dikkat, hava birimi ateş altında!
+  08  Hasar var ama uçabiliyoruz, uzaktan devam!
+  09  Air bir, bize ateş ediyor!
+  10  Vurulduk, yükseliyorum!
+  11  Merkez, Air bir isabet aldı!
+  12  Air bir, menzilden çıkıyorum!
+
+[bitti]
+  01  Hava birimi üsse dönüyor, tamam.
+  02  Görev bitti, geri dönüyoruz.
+  03  Yakıt azaldı, üsse dönüş yapıyorum.
+  04  Hava birimi bölgeden ayrılıyor, kolay gelsin.
+  05  İşimiz burada bitti, iyi nöbetler.
+  06  Air bir, üsse dönüyorum.
+  07  Merkez, Air bir görevden çıkıyor.
+  08  Air bir, yakıt azaldı, dönüyorum.
+  09  İyi nöbetler, Air bir ayrılıyor.
+
+[buldu]
+  01  Yeniden gördüm, takibe devam ediyorum.
+  02  Buldum onu, tam altımızda.
+  03  Hedef tekrar görüşte, ekipler yönelsin.
+  04  Görsel temas yeniden sağlandı.
+  05  Merkez, şüpheliyi buldum, konumu geçiyorum.
+  06  Tekrar bizde, bu sefer kaçamaz.
+  07  Hareket var, evet, bu o.
+  08  Air bir, onu yeniden gördüm.
+  09  Merkez, tekrar kameramda.
+  10  Buldum, altımda.
+  11  Air bir, görsel temas geri geldi.
+  12  İşte orada, ekipler bana baksın.
+
+[bulundusaklan]
+  01  İşte orada, saklandığı yerden çıktı.
+  02  Air bir, saklandığı yerden çıktı.
+  03  Gizlendiği yeri görüyorum.
+  04  Merkez, saklanıyormuş, buldum.
+  05  Air bir, gizlendiği yerden ayrıldı.
+
+[catisma]
+  01  Yerde çatışma var, dikkatli olun.
+  02  Şüpheli ekiplere ateş açıyor, siper alın.
+  03  Namlu ateşini görüyorum, konumu altımızda.
+  04  Silahlı ve ateş ediyor, açıkta durmayın.
+  05  Yer ekipleri, sol taraftan dolaşın, sizi göremiyor.
+  06  Çatışma sürüyor, ambulans hazır beklesin.
+  07  Şüpheli şarjör değiştiriyor olabilir, fırsatı kullanın.
+  08  Ekiplerimiz ateş altında, takviye gönderin.
+  09  Air bir, ateş ettiğini görüyorum.
+  10  Merkez, yerde çatışma sürüyor.
+  11  Yer ekipleri, siperde kalın.
+  12  Air bir, ateş hattının üzerindeyim.
+  13  Ekipler, konumu altımda, dikkat.
+  14  Air bir, çatışmayı izliyorum.
+
+[gece]
+  01  Işığı üzerine tuttum, kaçacak yeri yok.
+  02  Air bir, projektör üzerinde.
+  03  Işığı ona tutuyorum.
+  04  Karanlık ama termal kamerada görünüyor.
+  05  Air bir, gece kamerasıyla izliyorum.
+
+[geldi]
+  01  Hava birimi bölgede, şüpheliyi arıyoruz.
+  02  Merkez, hava birimi olay yerinde.
+  03  Bölgenin üzerindeyiz, taramaya başladık.
+  04  Hava birimi göreve hazır, yer ekipleri bizi duyuyor mu?
+  05  Yukarıdan destek veriyoruz, frekansta kalın.
+  06  Hava birimi görevi devraldı.
+  07  Merkez, Air bir bölgede.
+  08  Air bir, olay yerinin üzerindeyim.
+  09  Air bir göreve hazır, frekanstayım.
+  10  Merkez, Air bir, yukarıdan destek veriyorum.
+  11  Air bir, bölgeyi tarıyorum.
+  12  Yer ekipleri, Air bir sizi duyuyor.
+
+[gordu]
+  01  Şüpheliyi görüyorum, takipteyim.
+  02  Görüntü bizde, yer ekiplerini yönlendiriyorum.
+  03  Hedef altımızda, gözümüz üzerinde.
+  04  Net görüntü var, kaybetmem mümkün değil.
+  05  Şüpheli görüş alanımda, takip sürüyor.
+  06  Tam üzerindeyim, konumunu bildiriyorum.
+  07  Hedefi kilitledim, ekipler beni takip etsin.
+  08  Her hareketini görüyorum, acele etmeyin.
+  09  Şüpheli hâlâ önümüzde, görüntü temiz.
+  10  Yukarıdan bakınca yollar açık, önünü kesebilirsiniz.
+  11  Gözümü ayırmıyorum, takip bende.
+  12  Merkez, hedefle görsel temas sürüyor.
+  13  Onu görüyorum, sakin olun, bir yere gidemez.
+  14  Air bir, görüntü bende.
+  15  Air bir, şüpheli altımda.
+  16  Merkez, Air bir, hedefi izliyorum.
+  17  Yukarıdan net görünüyor.
+  18  Air bir, görsel temas sürüyor.
+  19  Onu görüyorum, yer ekiplerini yönlendiriyorum.
+  20  Air bir, üzerinden ayrılmıyorum.
+  21  Hedef kameramda, takip kolay.
+  22  Merkez, şüpheliyi an an izliyorum.
+  23  Air bir, kaçacak yeri yok.
+
+[icerde]
+  01  Şüpheli kapalı bir alana girdi, göremiyorum.
+  02  Air bir, binaya girdi, göremiyorum.
+  03  Çatıyı izliyorum, çıkarsa bildiririm.
+  04  Merkez, içeride, çıkışlar yer ekiplerinde.
+  05  Air bir, binanın üzerinde bekliyorum.
+
+[kayip]
+  01  Görüntüyü kaybettim, tarıyorum.
+  02  Göz teması yok, bölgede dönüyoruz.
+  03  Binaların arasında kaybettim, bir tur daha atıyorum.
+  04  Merkez, hedefi göremiyorum, yer ekipleri baksın.
+  05  Termal kameraya geçtim, arıyorum.
+  06  Son gördüğüm yer burası, etrafı kontrol edin.
+  07  Bir köprünün altında olabilir, görüş yok.
+  08  Şu an temas yok, aramayı genişletiyorum.
+  09  Air bir, görüntüyü kaybettim.
+  10  Merkez, şu an göremiyorum.
+  11  Air bir, geniş tur atıyorum.
+  12  Kameramdan çıktı, arıyorum.
+  13  Air bir, son konumun üzerindeyim.
+  14  Göremiyorum, yer ekipleri ne durumda?
+
+[sabit]
+  01  Şüpheli olduğu yerde duruyor, hareket yok.
+  02  Hedef sabit, ekipler yaklaşabilir.
+  03  Bir yere gitmiyor, etrafını sarın.
+  04  Konumunu koruyor, bekliyoruz.
+  05  Hedef yerinde, çemberi kapatın.
+  06  Hareket görmüyorum, hâlâ aynı noktada.
+  07  Şüpheli bekliyor, bir plan yapıyor olabilir.
+  08  Air bir, hedef duruyor.
+  09  Merkez, şahıs hareketsiz.
+  10  Air bir, üzerinde dönüyorum, kıpırdamıyor.
+  11  Bekliyor, yer ekipleri yaklaşabilir.
+  12  Air bir, konumu değişmedi.
+
+[suda]
+  01  Air bir, şahıs suda, altımda.
+  02  Yüzüyor, yukarıdan izliyorum.
+  03  Merkez, şüpheli suda, kıyıları tutun.
+  04  Air bir, sudan çıkarsa bildiririm.
+
+[yaya]
+  01  Koşarak uzaklaşıyor, sokağın sonunu tutun.
+  02  Yaya kaçış var, köpekli ekip yönlendirin.
+  03  Koşuyor, nefesi yetmez, sıkıştırın.
+  04  Air bir, şahıs koşuyor, altımda.
+  05  Yaya kaçıyor, yukarıdan izliyorum.
+  06  Air bir, koşan şahsı görüyorum.
+  07  Yer ekipleri, önüne geçin, koşuyor.
+  08  Merkez, yaya şüpheli görüntümde.
+  09  Air bir, koşmaya devam ediyor.
+  10  Arkasındaki ekip, yavaşlama.
+  11  Yaya, hızlı, ama benden kaçamaz.
+
+[yoldisi]
+  01  Air bir, araç yoldan çıktı.
+  02  Merkez, yol dışında ilerliyor, görüyorum.
+  03  Araç yolu bıraktı, üzerindeyim.
+
+[yon]
+  01  Araç yön değiştirdi, dikkatli olun.
+  02  Ani dönüş yaptı, yeni yönünü bildiriyorum.
+  03  Rotasını değiştirdi, ekipler uyarılsın.
+  04  Yön değişikliği var, ben hâlâ üzerindeyim.
+
+[yongeri]
+  01  Geri dönüyor, tekrar ediyorum, geri dönüyor.
